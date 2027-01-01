@@ -54,7 +54,7 @@ h1{font-size:clamp(50px,8.4vw,116px);line-height:.88;font-weight:800;font-stretc
 <div class="in say">
 <h1>Tejas Wandile</h1>
 <p class="lede">I'm a robotics master's student at Penn, working on how robots see and move. Before that I studied mechanical engineering at IIT Bombay, where I built and controlled a quadcopter that swings a pendulum, locks it in place and steadies itself with the added weight.</p>
-<div class="btns"><a class="btn fill" href="#work">See projects</a><a class="btn" href="https://github.com/Tejas1194">GitHub</a><a class="btn" href="https://www.linkedin.com/in/tejas-wandile-6aa989306">LinkedIn</a></div>
+<div class="btns"><a class="btn fill" href="#work">See projects</a><a class="btn" href="https://drive.google.com/file/d/1oiczFn4gkMY0DgvvomtE7_tyt2Xub6dX/view">CV</a><a class="btn" href="https://github.com/Tejas1194">GitHub</a><a class="btn" href="https://www.linkedin.com/in/tejas-wandile-6aa989306">LinkedIn</a></div>
 </div>
 <div class="in fly"><p id="hint" role="status">Move your cursor to fly the drone. Click to set a waypoint.</p><button class="btn" id="demo" type="button">Swing and lock</button><button class="btn" id="play" type="button">Pause</button></div>
 </header>
@@ -243,14 +243,14 @@ footer a{color:inherit}
 <footer class="band" id="contact"><div class="in panel">
 <h2>Get in touch</h2>
 <a class="mail" href="mailto:tejasw@seas.upenn.edu">tejasw@seas.upenn.edu</a>
-<div class="end"><a href="https://github.com/Tejas1194">GitHub</a><a href="https://www.linkedin.com/in/tejas-wandile-6aa989306">LinkedIn</a><span style="padding:8px 0">Philadelphia</span></div>
+<div class="end"><a href="https://drive.google.com/file/d/1oiczFn4gkMY0DgvvomtE7_tyt2Xub6dX/view">CV</a><a href="https://github.com/Tejas1194">GitHub</a><a href="https://www.linkedin.com/in/tejas-wandile-6aa989306">LinkedIn</a><span style="padding:8px 0">Philadelphia</span></div>
 </div></footer>
 
 <script>
 {
 const $=i=>document.getElementById(i),R=Math.PI/180;
 // project filter
-const F=[['all','All'],['vision','3D vision'],['robots','Robots and control'],['ml','Machine learning'],['sim','Simulation and materials']],bar=document.querySelector('.filter');
+const F=[['all','All'],['vision','Computer vision'],['robots','Robots and control'],['ml','Machine learning'],['sim','Simulation and materials']],bar=document.querySelector('.filter');
 bar.innerHTML=F.map(([k,t])=>`<button type="button" id="f-${k}" data-k="${k}" aria-pressed="${k==='all'}">${t}</button>`).join('');
 bar.onclick=e=>{const b=e.target.closest('button');if(!b)return;
  bar.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));
